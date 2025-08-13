@@ -493,7 +493,11 @@ div.swiper-button-next {
 }
 
 
-
+@media (max-width: 390px) {
+  .swiper{
+transform: translateX(-14px);
+}
+  }
 @media (max-width: 375px) {
 
   #titulo{
@@ -510,6 +514,17 @@ div.swiper-button-next {
   display: block;
 }
 
+.profile-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+     
+      gap: 100px;
+}
+
+
+
 .button1{
 margin-bottom: 25px;
 }
@@ -519,7 +534,7 @@ margin-bottom: 25px;
 }
 
 .swiper{
-width: 400px;
+width: 350px;
 }
 
 .swiper a{
